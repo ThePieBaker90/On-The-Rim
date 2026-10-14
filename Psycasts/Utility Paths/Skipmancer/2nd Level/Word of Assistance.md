@@ -1,0 +1,33 @@
+---
+tags:
+  - Psycast
+  - Skipmancer
+  - 2nd-Level
+  - Empath
+---
+- **Path**:
+	- 2nd Level [[Skipmancer Psycasts|Skipmancer Psycast]] & [[Empath Psycasts|Empath Psycast]]
+- **Casting Time:**
+	- 1 Bonus Action.
+- **[[Psyfocus]] Cost:**
+	- .
+- **[[Neural Heat]] Generation:**
+	- .
+- [[Range]]:
+	- 100ft. (+40ft)
+- **Target**:
+	- An ally within range, does not require line of sight.
+- **Components**:
+	- Verbal.
+- **Duration**:
+	- Instant.
+- **Effects**:
+	- *You point at a creature before aiming your hand at a target point, the creature then must resist skipping to the new location.*
+	- The target ally is teleported to a point near you.
+		- You cannot teleport parts of a creature, you may only teleport the whole creature. ([[Cybernetics]] are considered parts of the creature)
+		- Everything the target creature has equipped or stored on them teleports with them. 
+- **Stats**:
+	- 5ft Near Range.
+	- 15ft$^3$ Max Target Creature Volume.
+- **Upcasting**:
+	- You may upcast this psycast. For every 10 psyfocus spent above the normal cost for this psycast, the range of this psycast increases by 40ft.
