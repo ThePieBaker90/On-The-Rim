@@ -15,13 +15,13 @@ tags:
 - [[Range]]:
 	- 20ft.
 - **Target**:
-	- A sphere with its center within range.
+	- A sphere with its center within range, goes around corners.
 - **Components**:
 	- Gesture.
 - **Duration**:
 	- Concentration, up to 5 Turns.
 - **Effects**:
-	- *You release a poison cloud to apply [[Poison Buildup]] and deal poison damage in an area. The cloud lasts a while but can be dissipated by strong winds.*
+	- *You release a poison cloud to apply [[Poison Buildup]] and deal poison damage to anyone who touches the vapors. The cloud lasts a while and can go around corners but is able to be dissipated by strong winds.*
 	- For the duration of this psycast creatures starting their turn within the target sphere, entering the target sphere for the first time this turn, or ending their turn within the target sphere must make a Constitution saving throw to resist the airborne poisons.
 		- On a failure, they take poison damage and gain several levels of [[Poison Buildup]].
 		- On a success, they gain a level of [[Poison Buildup]].

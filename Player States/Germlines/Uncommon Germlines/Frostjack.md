@@ -2,7 +2,7 @@
 tags:
   - Germline
 ---
-- *Frostjacks evolved from [[Starjack|Starjacks]] on the dark side of a tidally locked planet. Their resistance to cold and more resilient build allow them to adapt to many situations. (TRAPPIST-1e)*
+- *Frostjacks evolved from [[Starjack|Starjacks]] on the dark side of a tidally locked planet. Their resistance to cold and more resilient build allow them to adapt to many situations They are known for slow, calculating strength. (TRAPPIST-1e)*
 - **[[Metabolic Efficiency|Base Metabolic Efficiency:]]** -12 (100% Hunger)
 - **[[Germlines#Proportions|Proportions:]]**
 	- Medium, around 5-7ft tall generally
@@ -17,7 +17,7 @@ tags:
 	- [[Hair Color]]
 		- Blacks, Greys, Whites, Blues, Silvers, Purples
 	- [[Body Type]]
-		- Average, Muscled, Thin, Plus-Sized
+		- Average, Muscled, Plus-Sized
 	- [[Iris Color]]
 		- Blacks, Blues, Whites, Purples, Golds, Silvers
 	- [[Sclera Color]]
@@ -29,10 +29,11 @@ tags:
 	- [[Long Lifespan]]
 	- [[Omnivore]]
 - **[[Genes#Ability Genes|Ability Endogenes:]]**
-	- None.
+	- [[Dead Calm]]
 - **[[Genes#Passive Genes|Passive Endogenes]]**
 	- [[Darkvision (30ft)]]
 	- [[Cold Resistant]]
+	- [[Small Psycasting Modifier Decrease]]
 - **[[Genes#Skill Genes|Skill Endogenes:]]**
 	- [[Medium Constitution Increase]]
 	- [[Small Dexterity Increase]]

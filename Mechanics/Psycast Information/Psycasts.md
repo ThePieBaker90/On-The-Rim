@@ -116,7 +116,8 @@ aliases:
 		- This is different from "within a unique range" as that refers to stats ranges and does not require line of sight unless specified.
 	- A shape of any kind means it targets everything in the shape. 
 		- A shape in range can be arbitrarily placed by the caster anywhere as long as every point in the shape is within range.
-		- If a shape has a specific point that must be in range, only parts that are in line of sight of the point and within the shape are targeted.
+		- If a shape has a specific point that must be in range, only points that are in line of sight of the point and within the shape are targeted.
+			- "Goes around corners" allows points to be targeted within the shape where a continuous path (which does not leave the shape and does not go through objects) can be drawn from the point within range to the point.
 	- A target that is "grounded" is touching the floor.
 	- A "surface" target is touching some stable surface such as a wall, floor, ceiling.
 - A psycast's target doesn't have an inherent effect on the psycast and instead is referred to by other properties of the psycast.

@@ -3,7 +3,7 @@ tags:
   - Germline
 ---
 - *Like [[Psytch|Psytches]], Seers were created to deal with the dwindling supply of [[NOR-1 My First Psylink|psylinks]] on urbworlds. They possess an innate psychic ability, have an easier time learning [[Psycasts]], and dissipate [[Neural Heat]] faster. Their extra eye helps with vision related tasks.*
-- **[[Metabolic Efficiency|Base Metabolic Efficiency:]]** -13 (100% Hunger)
+- **[[Metabolic Efficiency|Base Metabolic Efficiency:]]** -14 (120% Hunger)
 - **[[Germlines#Proportions|Proportions:]]**
 	- Medium, around 5-6ft tall generally
 - **[[Germlines#Speed|Speed:]]**
@@ -30,6 +30,7 @@ tags:
 - **[[Genes#Ability Genes|Ability Endogenes:]]**
 	- [[Natural Psycaster]]
 - **[[Genes#Passive Genes|Passive Endogenes]]**
+	- [[Clairvoyant]]
 	- [[Darkvision (30ft)]]
 	- [[Increased Neural Heat Dissipation]]
 - **[[Genes#Skill Genes|Skill Endogenes:]]**
