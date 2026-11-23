@@ -27,12 +27,12 @@ tags:
 		- On a success, nothing happens.
 	- Afflicted creatures suffer the following effects:
 		- They cannot concentrate on psycasts.
-		- They gain disadvantage on all ability checks and rolls to hit.
+		- They gain disadvantage on all skill checks and rolls to hit.
 		- At the beginning of their turn, they must make another Constitution saving throw. 
 			- On a failure, they remain afflicted.
 			- On a success, they are no longer afflicted.
 	- If no creatures are afflicted by this psycast, this psycast ends.
-	- Creatures with a [[Stomach]] with an efficiency greater than 110% are unaffected by this psycast.
+	- Creatures with a [[Stomach]] with a [[Cybernetics#Cyber Modifier|Cyber Modifier]] greater than or +1 are unaffected by this psycast.
 - **Stats**:
 	- None.
 - **Upcasting**:
