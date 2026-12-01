@@ -13,12 +13,12 @@ tags:
 	* Humanoid creatures will regenerate 500ml of blood when taking a rest.
 	
 
-| Blood Loss Level    | ml of blood lost/left | [[Exhaustion]] Modifier |
+| Blood Loss Level    | % of Total Blood Lost | [[Exhaustion]] Modifier |
 | ------------------- | --------------------- | ----------------------- |
-| N/A                 | 0ml/5000ml            | +0                      |
-| Minor Blood Loss    | 500ml/4500ml          | +1                      |
-| Moderate Blood Loss | 1000ml/4000ml         | +2                      |
-| Major Blood Loss    | 1500ml/3500ml         | +3                      |
-| Severe Blood Loss   | 2000ml/3000ml         | +4                      |
-| Extreme Blood Loss  | 2500ml/2500ml         | +5                      |
-| Bled to Death       | 3000ml/2000ml         | +6                      |
+| N/A                 | 0%                    | +0                      |
+| Minor Blood Loss    | >10%                  | +1                      |
+| Moderate Blood Loss | >20%                  | +2                      |
+| Major Blood Loss    | >30%                  | +3                      |
+| Severe Blood Loss   | >40%                  | +4                      |
+| Extreme Blood Loss  | >50%                  | +5                      |
+| Bled to Death       | >60%                  | +6                      |

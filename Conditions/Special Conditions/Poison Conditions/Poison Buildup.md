@@ -6,8 +6,9 @@ tags:
 - Poison buildup always has an indefinite duration.
 - Poison buildup may stack.
 - When a creature has one or more levels of poison buildup, they suffer the following effects:
-	- They take 1 damage per level of poison buildup they have, per turn.
-	- When they take damage from this condition, they lose 1 level of poison buildup.
+	- They take 1 poison damage per level of poison buildup they have, per turn.
+	- They lose 1 level of poison buildup, per turn. 
+		- This effect occurs immediately after this condition has dealt its "per turn" damage.
 - Creatures who are immune to poison damage are immune to this condition.
 
 | Poison Buildup Level | Poison Damage Per Turn          | Overall Damage           |
