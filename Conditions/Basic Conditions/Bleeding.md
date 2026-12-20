@@ -8,7 +8,7 @@ tags:
 - When a creature has one or more levels of bleeding, they suffer the following effects:
 	- They lose 1 health per 2 levels of bleeding they have, per turn.
 		- 1 level of bleeding causes them to lose 1 health rather than 0.
-	- If they have 5 or more levels of bleeding, they gain [[Hemorrhage]].
+	- If they have 8 or more levels of bleeding, they gain [[Hemorrhage]].
 - Constructs are immune to bleeding unless otherwise stated.
 
 (The following table does not account for health loss increase due to [[Hemorrhage]])

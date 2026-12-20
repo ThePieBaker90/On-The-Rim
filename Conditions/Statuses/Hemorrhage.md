@@ -6,7 +6,7 @@ tags:
 - When a creature has the hemorrhage status, they suffer the following effects:
 	- They lose 1 health per 1 level of [[Bleeding]] they have, per turn.
 		- This replaces the original per turn health loss from [[Bleeding]].
-	- Their [[Bleeding]] level cannot go below 5.
+	- Their [[Bleeding]] level cannot go below 4.
 	- They lose 250ml of [[Body/Humanoid Body Parts/Cardiovascular System/Blood|Blood]] per turn.
 	- If they are [[Dying]], they automatically add 1 failed throw per turn.
 - Constructs are immune to hemorrhage unless otherwise stated.

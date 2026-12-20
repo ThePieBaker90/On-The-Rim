@@ -6,11 +6,11 @@
     "emojiStyle": "native",
     "iconColor": null,
     "recentlyUsedIcons": [
+      "LiListTodo",
+      "LiBone",
       "FarSquareCaretDown",
       "LiDna",
-      "LiCircuitBoard",
-      "TiHeartCog",
-      "LiListTodo"
+      "LiCircuitBoard"
     ],
     "recentlyUsedIconsSize": 5,
     "rules": [],
@@ -81,7 +81,6 @@
   "Conditions/Special Conditions/Ward.md": "FarSquareCaretUp",
   "Conditions/Special Conditions/Weakness.md": "FarSquareCaretDown",
   "Conditions/Statuses/Crumbling Mind.md": "LiSquareSquare",
-  "Conditions/Statuses/Cyberpsychosis.md": "LiSquareSquare",
   "Conditions/Statuses/Duplication Sickness.md": "LiSquareSquare",
   "Conditions/Statuses/Dying.md": "LiSquareSquare",
   "Conditions/Statuses/Exhaustion.md": "LiSquareSquare",
@@ -1585,5 +1584,8 @@
   "Traits/Genes/Passive Genes/Psycasting/Clairvoyant.md": "LiDna",
   "Traits/Genes/Passive Genes/Psycasting/Psycasting Modifier/Small Psycasting Modifier Decrease.md": "LiDna",
   "Traits/Genes/Ability Genes/Dead Calm.md": "LiDna",
-  "Conditions/Basic Conditions/Suppressed.md": "FarSquareCaretDown"
+  "Conditions/Basic Conditions/Suppressed.md": "FarSquareCaretDown",
+  "Conditions/Statuses/Chronic Statuses": "LiBone",
+  "Conditions/Statuses/Chronic Statuses/Cyberpsychosis.md": "LiSquareSquare",
+  "Conditions/Statuses/Chronic Statuses/Paralytic Abasia.md": "LiListTodo"
 }
