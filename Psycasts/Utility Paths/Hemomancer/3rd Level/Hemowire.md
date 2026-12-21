@@ -21,7 +21,7 @@ tags:
 - **Duration**:
 	- Channeled, up to 5 Turns.
 - **Effects**:
-	- *You grab your primary wrist with your offhand, pulling your hand away in one clean motion. A thin, bloody wire bridges from your wrist to your hand. The wire is sharp and very difficult to break making it a great melee weapon. Creatures you attack with it take slashing damage and begin [[Bleeding]]. If they were already [[Hemorrhage|Hemorrhaging]] [[Body/Humanoid Body Parts/Cardiovascular System/Blood|Blood]], they take additional damage, the wire can last longer, and you heal slightly.*
+	- *You grab your primary wrist with your offhand, pulling your hand away in one clean motion. A thin, bloody wire bridges from your wrist to your hand. The wire is sharp and very difficult to break making it a great melee weapon. Creatures you attack with it take slashing damage and begin [[Bleeding]]. If they were already [[Hemorrhage|Hemorrhaging]] [[Body/Humanoid Body Parts/Cardiovascular System/Blood|Blood]], they take additional damage, the wire lasts longer, and you heal slightly.*
 	- For the duration of this psycast, you gain the following effects:
 		- A thin wire of blood originates from your primary wrist, the other end of which is held by your off-hand.
 		- You lose a minor amount of health at the end of your turn.
@@ -35,7 +35,7 @@ tags:
 	- 4 Health Lost per Turn. 
 	- +5ft Reach Increase with Wire. (+5ft)
 	- 2d6 Slashing Damage from Wire Melee Attack.
-	- 3 Turn [[Bleeding]] Duration from Wire Melee Attack.
+	- 3 Levels of [[Bleeding]] Applied from Wire Melee Attack.
 	- +1d6 + [[Dexterity|DEX]] Additional Slashing Damage on [[Hemorrhage]] Melee Attack.
 	- +2 Turn Additional Max Psycast Duration on [[Hemorrhage]] Melee Attack.
 	- 4 Health Healed on [[Hemorrhage]] Melee Attack.

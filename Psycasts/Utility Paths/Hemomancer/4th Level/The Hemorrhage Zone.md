@@ -26,12 +26,12 @@ tags:
 	- For the duration of this psycast, creatures in the target sphere are afflicted.
 	- Afflicted creatures suffer the following:
 		- When they take damage, they gain [[Bleeding]].
-		- When [[Bleeding]], they require less duration to gain [[Hemorrhage]].
+		- When [[Bleeding]], they require less levels to gain [[Hemorrhage]].
 		- Their [[Movement Speed]] is slowed.
 - **Stats**:
 	- 1d10 Health Lost to Cover [[Materials/Blood|Blood]] Cost.
-	- 1 Turn [[Bleeding]] Duration.
-	- -3 Turns of [[Bleeding]] Duration to gain [[Hemorrhage]].
+	- 1 Level of [[Bleeding]] Applied from Damage.
+	- -3 Levels of [[Bleeding]] Required to gain [[Hemorrhage]].
 	- 5ft [[Movement Speed]] Slow.
 	- 25ft Target Sphere Radius. (+10ft)
 - **Upcasting**:

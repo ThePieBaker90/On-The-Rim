@@ -21,14 +21,14 @@ tags:
 - **Duration**:
 	- Concentration, up to 10 Turns.
 - **Effects**:
-	- *All creatures within range of you lose additional health from [[Bleeding]] and their [[Bleeding]] heals you.*
-	- For the duration of this psycast, all creatures within range of you are afflicted.
+	- *Afflict all creatures within range of you causing their [[Bleeding]] to heal you.*
+	- When this psycast is cast, all creatures within range of you are afflicted for the duration of this psycast.
 	- Afflicted creatures suffer the following effects:
 		- They lose additional health from [[Bleeding]].
 		- Health they lose from [[Bleeding]] heals you, scaling with the health lost.
 	- You cannot be afflicted by this psycast.
 - **Stats**:
 	- +3 Additional [[Bleeding]] Health Loss.
-	- 2:1 Health Lost from [[Bleeding]] to Health Healed Ratio.
+	- 1:1 Health Lost from [[Bleeding]] to Health Healed Ratio.
 - **Upcasting**:
 	- You may upcast this psycast. For every 15 psyfocus spent above the normal cost for this psycast, the range increases by 15ft.

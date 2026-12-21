@@ -26,14 +26,15 @@ tags:
 	- Make a ranged attack roll against the target creature, adding your psycasting ability modifier to the result. 
 		- On a hit, the bolt pierces the creature dealing piercing damage and applying [[Bleeding]].
 			- This does not trigger if the following effect would also trigger.
-		- On an attack roll with a result near the creature's effective [[Hit Class]], the bolt slashes the creature dealing slashing damage and applying a longer lasting [[Bleeding|Bleed]].
+		- On an attack roll with a result near the creature's effective [[Hit Class]], the bolt slashes the creature dealing slashing damage and applying a harsher [[Bleeding|Bleed]].
 			- The attack roll result does not need to be a hit and does include all modifiers.
+			- If this occurs, the barbed bolt may not trigger its piercing effects.
 - **Stats**:
 	- 1d4 Health Lost to Cover [[Materials/Blood|Blood]] Cost.
 	- 1d8 Piercing Damage from the Barbed Bolt Pierce. (+1d4 Piercing Damage)
 	- 1d6 Slashing Damage from Barbed Bolt Slash. (+1d4 Slashing Damage)
 	- Within 1 of a creature's effective [[Hit Class]] to Slash.
-	- 1 Turn [[Bleeding]] Duration from Barbed Bolt Pierce.
-	- 3 Turn [[Bleeding]] Duration from Barbed Bolt Slash.
+	- 1 Level of [[Bleeding]] Applied from Barbed Bolt Pierce.
+	- 3 Levels of [[Bleeding]] Applied from Barbed Bolt Slash.
 - **Upcasting**:
 	- You may upcast this psycast. For every 9 psyfocus spent above the normal cost for this psycast, the bolt deals an additional 1d4 piercing damage on a pierce and an additional 1d4 slashing damage on a slash.

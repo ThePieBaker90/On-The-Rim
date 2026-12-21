@@ -29,8 +29,8 @@ tags:
 - **Stats**:
 	- 1d6 Health Lost to Cover [[Materials/Blood|Blood]] Cost.
 	- 1d10 Piercing Damage from Blood Shards.
-	- 2 Turn [[Bleeding]] Duration from Blood Shards. (+1 Turn)
+	- 2 Levels of [[Bleeding]] Applied from Blood Shards. (+1 Level)
 	- 90 Degree Target Arc Angle.
 	- 30ft Target Arc Radius.
 - **Upcasting**:
-	- You may upcast this psycast. For every 16 psyfocus spent above the normal cost for this psycast, the duration of [[Bleeding]] applied is increased by 1 turn.
+	- You may upcast this psycast. For every 16 psyfocus spent above the normal cost for this psycast, the level of [[Bleeding]] applied is increased by 1 level.

@@ -21,17 +21,17 @@ tags:
 - **Duration**:
 	- 10 Turns. 
 - **Effects**:
-	- *You enter a blood fury, giving you additional [[Movement Speed]] and additional damage on all of your attacks. The bonuses from blood fury increase when you apply (or extend the duration of) [[Bleeding]] or [[Hemorrhage]].*
+	- *You enter a blood fury, giving you additional [[Movement Speed]] and additional damage on all of your attacks. The bonuses from blood fury increase when you apply [[Bleeding]] or [[Hemorrhage]].*
 	- This psycast has a variable called fury level, it starts at an initial value and can be any positive rational number rounded to 2 decimal places.
 	- This psycast may only be used while you are at or below a threshold of your max health (rounded up).
 		- If you end or begin your turn above the health threshold during this psycast's duration, this psycast ends.
 	- For the duration of this psycast, you gain the following effects:
-		- When you apply (or extend the duration of) the [[Bleeding]] [[Conditions|Condition]] onto any creature through any effect, your fury level increases.
-		- When you apply the [[Hemorrhage]] [[Conditions|Condition]] onto any creature through any effect, your fury level increases.
+		- When you apply 1 or more levels of [[Bleeding]] on any creature through any effect, your fury level increases.
+		- When you apply [[Hemorrhage]] onto any creature through any effect, your fury level increases.
 		- Your [[Movement Speed]] increases scaling with your fury level.
 		- When you deal damage, you deal extra damage scaling with your fury level.
-			- The damage type of the extra damage is the same type as the original damage's type. If the orginal damage is multiple types, it is whatever type dealt the most damage.
-		- If your fury level is at or above a value, oppurtunity actions may not target you.
+			- The damage type of the extra damage is the same type as the original damage's type. If the original damage is multiple types, it is whatever type dealt the most damage.
+		- If your fury level is at or above a value, opportunity actions may not target you.
 - **Stats**:
 	- 1 Initial Fury Level.
 	- 50% Max Health Threshold.
@@ -40,6 +40,6 @@ tags:
 	- +2 Extra Damage per Fury Level.
 	- +5ft [[Movement Speed]] Increase per Fury Level.
 	- 30ft Max [[Movement Speed]] Increase from Fury Levels.
-	- 5 Min Fury Level to Avoid Oppurtunity Actions.
+	- 5 Min Fury Level to Avoid Opportunity Actions.
 - **Upcasting**:
 	- You cannot upcast this psycast.
