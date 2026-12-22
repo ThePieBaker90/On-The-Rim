@@ -1,0 +1,38 @@
+---
+tags:
+  - Psycast
+  - Hemomancer
+  - 2nd-Level
+---
+- **Path**:
+	- 2nd Level [[Hemomancer Psycasts|Hemomancer Psycast]]
+- **Casting Time:**
+	- 1 Bonus Action.
+- **[[Psyfocus]] Cost:**
+	- 6
+- **[[Neural Heat]] Generation:**
+	- 20
+- [[Range]]:
+	- 40ft.
+- **Target**:
+	- A creature within range.
+- **Components**:
+	- Kinetic.
+- **Duration**:
+	- 3 Turns.
+- **Effects**:
+	- *You imbue psychic energy into an enemy's bloodstream; When they [[Bleeding|Bleed]], their blood begins floating to connect each end of their wounds like a blood-red thread. At any moment of your choosing, or when the psycast ends, these threads may close in. This causes them to lose health scaling exponentially with how much they have begun bleeding.
+	- This psycast has a variable called bleed mark, it starts at an initial value and can be any positive integer.
+	- For the duration of this psycast, the target creature is afflicted.
+	- Afflicted creatures suffer the following:
+		- When they gain 1 or more levels of [[Bleeding]] through any effect, bleed mark increases and the duration of this psycast increases.
+		- When this psycast ends, they lose health exponentially scaling with bleed mark.
+	- You can end this psycast at any time.
+- **Stats**:
+	- 0 Initial Bleed Mark.
+	- 4 Max Bleed Mark. (+1 Max)
+	- +1 Bleed Mark on [[Bleeding]] Application.
+	- +1 Turn Additional Max Psycast Duration on [[Bleeding]] Application.
+	- $2^{(bleedmark)}$ Health Lost  
+- **Upcasting**:
+	- You may upcast this psycast. For every 18 psyfocus spent above the normal cost for this psycast, the maximum bleed mark value increases by 1.

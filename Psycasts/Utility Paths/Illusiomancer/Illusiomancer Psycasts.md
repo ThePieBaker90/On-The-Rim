@@ -6,7 +6,7 @@ aliases:
   - Illusiomancer
   - Illusiomancer Psycast
 ---
-*Illusiomancers specialize in disrupting others perceptions. Their psycasts send out psychic waves which interrupt signals in creature's brains causing them to perceive false visions, sounds, feelings, smells, or other sensory inputs.*
+*Illusiomancers specialize in disrupting others' perceptions. Their psycasts send out psychic waves which interrupt signals in creature's brains causing them to perceive false visions, sounds, feelings, smells, or other sensory inputs.*
 ## Core Psycasts
 - 1st Level:
 	- [[Projection]] (3, 0)+

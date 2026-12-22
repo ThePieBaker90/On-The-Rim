@@ -6,23 +6,24 @@ aliases:
   - Hemomancer
   - Hemomancer Psycast
 ---
-*todo.*
+*Hemomancers specialize in blood manipulation and wounding others. All of their psycasts create, affect, or benefit from [[Bleeding]] in some way. Many Hemomancers are [[Sanguophage|Sanguophages]] due to the need for blood to cast many of these psycasts, although the user's own blood can always be used.*
 ## Core Psycasts
 - 1st Level:
 	- [[Absorb Bleeding]] (28, 18)+
 	- [[Barbed Bolt]] (2, 11)+
 - 2nd Level:
+	- [[Bloodthread]] (6, 20)+
 	- [[Malice Shards]] (4, 22)+
 	- [[Sap'n'Surge]] (5, 18)
 - 3rd Level:
 	- [[Blood Tribute]] (15, 0)
 	- [[Hemowire]] (5, 25)+
 - 4th Level:
-	- [[The Hemorrhage Zone]] (3, 44)
-	- [[Bryce's Bloodsteal]] (5, 20)
+	- [[The Hemorrhage Zone]] (3, 44)+
+	- [[Bryce's Bloodsteal]] (5, 20)+
 - 5th Level:
 	- [[Blood Fury]] (15, 45)
-	- [[Mutate Part]]
+
 ## Miscasts
 - Level 1 Miscast - .
 	- .
@@ -36,4 +37,4 @@ aliases:
 - 4th Level:
 	- .
 - 5th Level:
-	- .
+	- [[Mutate Part]] ( , )+ ([[Mortilord Psycasts|Mortilord]])

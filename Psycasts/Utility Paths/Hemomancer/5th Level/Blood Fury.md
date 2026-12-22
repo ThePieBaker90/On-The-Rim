@@ -26,12 +26,12 @@ tags:
 	- This psycast may only be used while you are at or below a threshold of your max health (rounded up).
 		- If you end or begin your turn above the health threshold during this psycast's duration, this psycast ends.
 	- For the duration of this psycast, you gain the following effects:
-		- When you apply 1 or more levels of [[Bleeding]] on any creature through any effect, your fury level increases.
-		- When you apply [[Hemorrhage]] onto any creature through any effect, your fury level increases.
-		- Your [[Movement Speed]] increases scaling with your fury level.
-		- When you deal damage, you deal extra damage scaling with your fury level.
+		- When you apply 1 or more levels of [[Bleeding]] on any creature through any effect, fury level increases.
+		- When you apply [[Hemorrhage]] onto any creature through any effect, fury level increases.
+		- Your [[Movement Speed]] increases scaling with fury level.
+		- When you deal damage, you deal extra damage scaling with fury level.
 			- The damage type of the extra damage is the same type as the original damage's type. If the original damage is multiple types, it is whatever type dealt the most damage.
-		- If your fury level is at or above a value, opportunity actions may not target you.
+		- If fury level is at or above a value, opportunity actions may not target you.
 - **Stats**:
 	- 1 Initial Fury Level.
 	- 50% Max Health Threshold.

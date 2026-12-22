@@ -3,9 +3,10 @@ tags:
   - Psycast
   - Hemomancer
   - 5th-Level
+  - Mortilord
 ---
 - **Path**:
-	- 5th Level [[Hemomancer Psycasts|Hemomancer Psycast]]
+	- 5th Level [[Hemomancer Psycasts|Hemomancer Psycast]] & [[Mortilord Psycasts|Mortilord Psycast]]
 - **Casting Time:**
 	- 1 Action.
 - **[[Psyfocus]] Cost:**

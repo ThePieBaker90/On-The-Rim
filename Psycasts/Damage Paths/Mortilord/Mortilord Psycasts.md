@@ -37,3 +37,4 @@ aliases:
 	- .
 - 5th Level:
 	- [[Resurrect]] (85, 0) ([[Mendopath Psycasts|Mendopath]])
+	- [[Mutate Part]] ( , )+ ([[Hemomancer Psycasts|Hemomancer]])
