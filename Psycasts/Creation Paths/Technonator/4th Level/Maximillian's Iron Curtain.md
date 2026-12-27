@@ -1,0 +1,36 @@
+---
+tags:
+  - Psycast
+  - Technonator
+  - 4th-Level
+---
+- **Path**:
+	- 4th Level [[Technonator Psycasts|Technonator Psycast]]
+- **Casting Time:**
+	- 1 Action.
+- **[[Psyfocus]] Cost:**
+	- .
+- **[[Neural Heat]] Generation:**
+	- .
+- [[Range]]:
+	- .
+- **Target**:
+	- A cuboid with the center of its base within range and intersecting with a stable surface. The cuboid may intersect with the ground or walls.
+- **Components**:
+	- Kinetic.
+- **Duration**:
+	- .
+- **Effects**:
+	- *.*
+	- For the duration of this psycast, a wall of steel takes up the target cuboid. The wall is impassible and has its own health.
+		- If the steel wall is created on a creature, the creature is pushed away from the wall.
+			- If the steel wall is restricted by a wall or ceiling, it will stop at the obstruction.
+		- If the steel wall is reduced to 0 health, it is destroyed and this psycast ends if it has not already.
+- **Stats**:
+	- . Steel Wall Health.
+	- 1ft Target Cuboid Length.
+	- 20ft Target Cuboid Width.
+	- 20ft Target Cuboid Height.
+- **Upcasting**:
+	- You may upcast this psycast. For every . psyfocus spent above the normal cost for this psycast, you extend the width or height of the target cuboid by 5ft.
+		- This may be done to multiple faces with multiple upcasts.

@@ -6,7 +6,7 @@ aliases:
 
 
 TODO
-- Can targets naturally intersect the ground? [[Rock Wall]] 
+- Can targets naturally intersect the ground? [[Rock Wall]] Indicates no
 - Grounded is on the ground, where gravity is pointing, not a wall. [[Rock Wall]]
 - We dont use originating anymore.
 - Points must be in air on on ground, they cannot be inside of something such as inside a wall.

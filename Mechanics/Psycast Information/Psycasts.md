@@ -5,12 +5,22 @@ aliases:
   - Psycast
 ---
 ## Psycast Overview
-- Psycasts are the equivalent to spells and are how magic is done in this universe. Psycasts can only be used by creatures with a [[NOR-1 My First Psylink|Psylink]] (called psycasters or casters), be it installed, natural, or some other form. You must learn a psycast before you can use it.
-- Psycasts all have several properties, they are: [[#Psycast Paths]], [[#Casting Time]], [[#Psycast Costs]], [[#Psycast Range]], [[#Psycast Targeting]], [[#Psycast Components]], [[#Psycast Duration, Concentration, and Channeling|Psycast Duration]], [[#Psycast Effects]], [[#Psycast Stats]] and [[#Upcasting]]. Each of these are detailed in their own section below.
+- Psycasts are the equivalent to spells and are how magic is done in this universe. Psycasts can only be used by creatures with a [[NOR-1 My First Psylink|Psylink]] (called psycasters or casters) who know that specific psycast.
+- Psycasts all have several properties, they are each covered in depth in the sections below.
+	- [[#Psycast Paths|Psycasting Path]]
+	- [[#Casting Time]] 
+	- [[#Psycast Costs|Costs]]
+	- [[#Psycast Range|Range]]
+	- [[#Psycast Targeting|Targets]]
+	- [[#Psycast Components|Components]]
+	- [[#Psycast Duration, Concentration, and Channeling|Duration]]
+	- [[#Psycast Effects|Effects]]
+	- [[#Psycast Stats|Stats]]
+	- [[#Upcasting|Upcast Effects]]. 
 - A creature with a [[NOR-1 My First Psylink|Psylink]] may only use psycasts that they have learned. More info on learning psycasts in [[#Learning Psycasts]].
 ## Learning Psycasts
 - A creature has known psycasts that they may use, you may learn new psycasts when prompted by an effect (typically a level up) to permanently add psycasts to your known psycasts.
-- When you learn a new psycast, you choose a psycast that you fulfill all of its conditions to learn. Different types of psycasts have different conditions but they can be put into three categories: Level 1 Psycasts, Upper-Level Psycasts, and Crosspath Psycasts.
+- When you learn a new psycast, you choose a psycast that you fulfill all of its conditions to learn. Different types of psycasts have different conditions but they all can be put into three broad categories: Level 1 Psycasts, Upper-Level Psycasts, and Crosspath Psycasts.
 ### Learning Level 1 Psycasts
 - Level 1 psycasts have no prerequisites to learn.
 ### Learning Upper-Level Psycasts
@@ -18,7 +28,7 @@ aliases:
 	- For example, learning a level 3 [[Aquator Psycasts|Aquator Psycast]] requires a level 2 [[Aquator Psycasts|Aquator Psycast]] to be known.
 ### Learning Crosspath Psycasts
 - If a psycast is a [[#Crosspaths|Crosspath Psycast]], you must know a psycast of 1 lower level from any [[#Psycast Paths|Path of the Psycast Being Learned]]. You must also know a psycast (of any level) from every [[#Psycast Paths|Path of the Psycast Being Learned]].
-	- For example, learning a Level 4 [[Neuropath Psycasts|Neuropath]] [[Aquator Psycasts|Aquator]] Psycast requires either of the following to be learned:
+	- For example, learning a Level 4 [[Neuropath Psycasts|Neuropath]] [[Aquator Psycasts|Aquator]] Psycast requires either of the following to be known:
 		- A level 3 [[Neuropath Psycasts|Neuropath Psycast]] and any level [[Aquator Psycasts|Aquator Psycast]] to be known 
 		- A level 3 [[Aquator Psycasts|Aquator Psycast]] and any level [[Neuropath Psycasts|Neuropath Psycast]] to be known.
 ## Psycast Phases
@@ -32,7 +42,7 @@ aliases:
 - This phase lasts throughout the casting time of the psycast, during this time the psycast may be interrupted depending on the casting time (more details under [[#Casting Time]]). During this phase you satisfy the [[#Psycast Components|Psycast's Components]] at all times. Once the casting time has elapsed, the psycast moves to the cast phase.
 - The caster may [[#Interrupting|Interrupt]] the casting phase at any time.
 ### Cast Phase (Immediate effects occur)
-- This phase happens immediately after the casting phase has passed, during this phase all immediate effects of the psycast occur (more details under [[#Psycast Effects]]) and you roll on the [[Neural Heat#Exceeding the Neural Heat Limit|cast effect table]] if applicable. This phase passes to the active phase once all immediate effects are resolved. 
+- This phase happens immediately after the casting phase has passed, during this phase all immediate effects of the psycast occur (more details under [[#Psycast Effects]]) and you roll on the [[Neural Heat#Exceeding the Neural Heat Limit|cast effect table]] if applicable. This phase passes to the active phase once all immediate effects are dealt with.
 - The caster cannot [[#Interrupting|Interrupt]] the cast phase without external effects.
 ### Active Phase (Recurring, passive, afflicting and delayed effects occur)
 - This phase happens after the cast phase, during this phase all recurring, passive, afflicting, or delayed effects from the psycast occur. Once the duration of the psycast passes, the phase passes to the end phase. 

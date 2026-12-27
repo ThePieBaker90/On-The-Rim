@@ -20,7 +20,7 @@ aliases:
 	- [[Melee Sentry]]
 - 4th Level:
 	- [[Advanced Turret]]
-	- [[Defensive Sentry]]
+	- [[Maximillian's Iron Curtain]] ( , )+
 - 5th Level:
 	- [[Duplicate Tech]]
 ## Miscasts
