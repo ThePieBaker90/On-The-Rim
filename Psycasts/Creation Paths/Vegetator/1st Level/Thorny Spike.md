@@ -13,9 +13,9 @@ tags:
 - **[[Neural Heat]] Generation:**
 	- 12
 - [[Range]]:
-	- 25ft.
+	- 35ft.
 - **Target**:
-	- A point within range and a creature within thorny vine range of that point.
+	- A grounded point within range and a creature within thorny vine range of that point.
 - **Components**:
 	- Kinetic.
 - **Duration**:

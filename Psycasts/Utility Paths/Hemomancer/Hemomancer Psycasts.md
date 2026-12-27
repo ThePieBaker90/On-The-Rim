@@ -9,7 +9,7 @@ aliases:
 *Hemomancers specialize in blood manipulation and wounding others. All of their psycasts create, affect, or benefit from [[Bleeding]] in some way. Many Hemomancers are [[Sanguophage|Sanguophages]] due to the need for blood to cast many of these psycasts, although the user's own blood can always be used.*
 ## Core Psycasts
 - 1st Level:
-	- [[Absorb Bleeding]] (28, 18)+
+	- [[Absorb Bleeding]] (28, 18)+85
 	- [[Barbed Bolt]] (2, 11)+
 - 2nd Level:
 	- [[Bloodthread]] (6, 20)+
@@ -25,10 +25,10 @@ aliases:
 	- [[Blood Fury]] (15, 45)
 
 ## Miscasts
-- Level 1 Miscast - .
-	- .
-- Level 2 Miscast - .
-	- .
+- Level 1 Miscast - Veinburst
+	- Your weakest veins burst, you gain 1d4+1 levels of [[Bleeding]].
+- Level 2 Miscast - Hemophiliac Surge
+	- Your body stops effectively sealing wounds, you gain [[Hemophiliac]] for 10 turns.
 ## Crosspath Psycasts
 - 2nd Level:
 	- [[Acidify Blood]] (5, 26)+ ([[Chemlord Psycasts|Chemlord]])

@@ -31,5 +31,5 @@ tags:
 	- 10ft Target Cuboid Width. (+10ft*)
 	- 10ft Target Cuboid Height. (+10ft*)
 - **Upcasting:**
-	- You may upcast this psycast. For every 10 psyfocus spent above the normal cost for this psycast, you extend the length, width, or height of the cuboid by 10ft.
+	- You may upcast this psycast. For every 10 psyfocus spent above the normal cost for this psycast, you extend the length, width, or height of the target cuboid by 10ft.
 		- This may be done to multiple faces with multiple upcasts.

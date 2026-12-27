@@ -26,9 +26,12 @@ tags:
 		- If the rock wall is created on a creature, the creature is pushed away from the wall.
 			- If the rock wall is restricted by a wall or ceiling, it will stop at the obstruction.
 		- If the rock wall is reduced to 0 health, it is destroyed and this psycast ends.
-		- The rock wall can be climbed with relative ease.
+		- The rock wall can be climbed by succeeding an easy Athletics ([[Strength]]) skill check.
+		- The rock wall takes additional damage from force damage.
 - **Stats**:
 	- 50 Rock Wall Health. (+25 Health)
+	- x2 Force Damage Multiplier on Wall.
+	- 10 DC Athletics Skill Check to Climb Wall.
 	- 5ft Target Cuboid Length.
 	- 20ft Target Cuboid Width.
 	- 20ft Target Cuboid Height.

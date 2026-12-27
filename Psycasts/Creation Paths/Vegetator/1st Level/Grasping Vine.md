@@ -13,7 +13,7 @@ tags:
 - **[[Neural Heat]] Generation:**
 	- 14
 - [[Range]]:
-	- 25ft.
+	- 35ft.
 - **Target**:
 	- A grounded point within range.
 - **Components**:

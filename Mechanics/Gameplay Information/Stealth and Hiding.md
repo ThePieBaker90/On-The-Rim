@@ -19,8 +19,9 @@ tags:
 ## Obscurations
 - Obscurations are parts of the environment that make you harder or easier to spot. 
 - There are 3 types of obscurations; Cover, Light, and Effect obscurations.
-- The obscuration base DC is used to represent how difficult it is to hide in your environment. To find the obscuration base DC, simply add up the obscuration modifiers of all relevant obscurations.
+- The obscuration base DC is used to represent how difficult it is to hide in your environment. To find the obscuration base DC, add up the obscuration modifiers of all relevant obscurations.
 	- A lower obscuration base DC means you are more difficult to find. A higher one means you are easier to find.
+	- Relevant obscurations are obscurations which impede enemies ability to see you. If an obscuration is ineffective against an enemy, the obscuration is not relevant.
 
 | Cover        | Obscuration Modifier | Light        | Obscuration Modifiers |
 | ------------ | -------------------- | ------------ | --------------------- |
@@ -52,6 +53,7 @@ tags:
 ### Light
 - Light is relevant for the [[#Hide Action]], the [[#Sneak Action]], and any [[Sight-Based Perception|Sight-Based]] [[#Seek Action|Seek Actions]].
 - There are 5 types of light; Bright light, normal light, dim light, darkness, and void.
+- See [[Lighting]].
 #### Bright Light
 - A creature is brightly lit while in [[Lighting#Bright Light|Bright Light]].
 - This has an obscuration modifier of 15.

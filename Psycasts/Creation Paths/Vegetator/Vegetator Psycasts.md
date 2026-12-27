@@ -11,21 +11,21 @@ aliases:
 - 1st Level:
 	- [[Ritual of Cultivation]] (25, 0)
 	- [[Grasping Vine]] (2, 14)
-	- [[Thorny Spike]] (2, 12)
+	- [[Thorny Spike]] (2, 12)+
 - 2nd Level:
-	- [[Conjure Foliage]]
+	- [[Conjure Foliage]] (10, 0)
 	- [[Local Flora]]
 - 3rd Level:
 	- [[Rising Flower Platform]]
 	- [[Thorny Ground]]
-	- [[Tree Wall]]
+	- [[Tree Wall]] (8, 32)+
 - 4th Level:
 	- [[Ivy Kudzu Bomb]]
 - 5th Level:
 	- [[Stylized Lifeweaver Grab]]
 ## Miscasts
 - Level 1 Miscast - .
-	- .
+	- .  
 - Level 2 Miscast - .
 	- .
 ## Crosspath Psycasts

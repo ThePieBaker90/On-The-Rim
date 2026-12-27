@@ -9,22 +9,24 @@ tags:
 - **Casting Time:**
 	- 1 Action.
 - **[[Psyfocus]] Cost:**
-	- .
+	- 10
 - **[[Neural Heat]] Generation:**
-	- .
+	- 0
 - [[Range]]:
-	- .
+	- 35ft.
 - **Target**:
-	- A point within range.
+	- A grounded point within range.
 - **Components**:
 	- Kinetic.
 - **Duration**:
-	- .
+	- 1 Hour.
 - **Effects**:
 	- *You conjure a thick bush which can be used as a hiding spot*
-	- You create a thick bush at the target point. Medium or smaller creatures may hide in or around the bush.
-		- The bush
+	- For the duration of this psycast, a thick bush grows out of the target point.
+		- Medium or smaller creatures may hide in or around the bush.
+		- The bush is considered [[Stealth and Hiding#Heavy Cover|Heavy Cover]] when it is a relevant [[Stealth and Hiding#Obscurations|Obscuration]].
+		- The bush can be freely moved through.
 - **Stats**:
-	- .
+	- 2.5ft Bush Radius. 
 - **Upcasting**:
-	- You may upcast this psycast. For every . psyfocus spent above the normal cost for this psycast, .
+	- You cannot upcast this psycast.

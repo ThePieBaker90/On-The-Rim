@@ -11,7 +11,7 @@ tags:
 - **[[Psyfocus]] Cost:**
 	- 6
 - **[[Neural Heat]] Generation:**
-	- 28 (14)
+	- 28 (9)
 - [[Range]]:
 	- 25ft.
 - **Target**:
@@ -27,10 +27,8 @@ tags:
 		- If the ice wall is created on a creature, the creature is pushed up by the wall.
 			- If the ice wall is restricted by a wall or a ceiling, it will stop at the obstruction. 
 		- If the ice wall is reduced to 0 health, it is destroyed and this psycast ends.
-		- The ice wall takes additional damage from fire damage.
 - **Stats**:
 	- 45 Ice Wall Health. (+20 Health)
-	- x2 Fire Damage Modifier on Wall.
 	- 5ft Target Cuboid Length.
 	- 25ft Target Cuboid Width.
 	- 15ft Target Cuboid Height.

@@ -7,23 +7,32 @@ tags:
 - **Path**:
 	- 3rd Level [[Vegetator Psycasts|Vegetator Psycast]]
 - **Casting Time:**
-	- .
+	- 1 Action.
 - **[[Psyfocus]] Cost:**
-	- .
+	- 8
 - **[[Neural Heat]] Generation:**
-	- .
+	- 32
 - [[Range]]:
-	- .
+	- 35ft.
 - **Target**:
-	- .
+	- A grounded cuboid normal to the ground with the center of its base within range.
 - **Components**:
-	- .
+	- Kinetic.
 - **Duration**:
-	- .
+	- 1 Minute. 
 - **Effects**:
-	- *.*
-	- .
+	- *Local trees grow rapidly from the ground, knotting and gnarling around each other to create a solid wall.*
+	- For the duration of this psycast, a wall of trees takes up the target cuboid. The wall is impassible, has its own health, and is made out of trees commonly found in the area.
+		- If the tree wall is created on a creature, the creature is pushed away from the wall.
+			- If the tree wall is restricted by a wall or ceiling, it will stop at the obstruction.
+		- If the tree wall is reduced to 0 health, it is destroyed and this psycast ends.
+		- The tree wall can be climbed by succeeding an moderate Athletics ([[Strength]]) skill check.
+		- If the tree wall takes fire damage it gains [[On Fire!]] for an indefinite duration until extinguished. Some trees may be immune to this effect.
 - **Stats**:
-	- .
+	- 40 Tree Wall Health.
+	- 13 DC Athletics Skill Check to Climb Wall.
+	- 5ft Target Cuboid Length.
+	- 30ft Target Cuboid Width.
+	- 20ft Target Cuboid Height.
 - **Upcasting**:
-	- You may upcast this psycast. For every . psyfocus spent above the normal cost for this psycast, .
+	- You may upcast this psycast. For every 12 psyfocus spent above the normal cost for this psycast, the width of the target cuboid is increased by 5ft.

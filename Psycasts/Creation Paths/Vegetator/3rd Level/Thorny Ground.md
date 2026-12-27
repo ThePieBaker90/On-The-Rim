@@ -22,7 +22,7 @@ tags:
 	- .
 - **Effects**:
 	- *.*
-	- .hurts to use movement
+	- .hurts to use movement within area
 - **Stats**:
 	- .
 - **Upcasting**:

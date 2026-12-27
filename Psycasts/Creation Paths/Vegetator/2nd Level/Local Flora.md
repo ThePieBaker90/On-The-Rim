@@ -22,7 +22,7 @@ tags:
 	- .
 - **Effects**:
 	- *.*
-	- .
+	- .Cultivate local flora nearby, main purpose is for ingredient gathering
 - **Stats**:
 	- .
 - **Upcasting**:

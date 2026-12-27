@@ -22,7 +22,7 @@ tags:
 	- .
 - **Effects**:
 	- *.*
-	- .
+	- Flower pedestal except it can go anywhere within a vine range from its initial point
 - **Stats**:
 	- .
 - **Upcasting**:
