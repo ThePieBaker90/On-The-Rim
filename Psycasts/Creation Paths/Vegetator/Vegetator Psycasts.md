@@ -17,7 +17,7 @@ aliases:
 	- [[Local Flora]]
 - 3rd Level:
 	- [[Rising Flower Platform]]
-	- [[Thorny Ground]]
+	- [[Thorny Ground]] ( , )+
 	- [[Tree Wall]] (8, 32)+
 - 4th Level:
 	- [[Ivy Kudzu Bomb]]

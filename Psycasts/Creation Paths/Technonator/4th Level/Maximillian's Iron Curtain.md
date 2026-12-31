@@ -13,13 +13,13 @@ tags:
 - **[[Neural Heat]] Generation:**
 	- .
 - [[Range]]:
-	- .
+	- 40ft.
 - **Target**:
 	- A cuboid with the center of its base within range and intersecting with a stable surface. The cuboid may intersect with the ground or walls.
 - **Components**:
 	- Kinetic.
 - **Duration**:
-	- .
+	- 5 Minutes.
 - **Effects**:
 	- *.*
 	- For the duration of this psycast, a wall of steel takes up the target cuboid. The wall is impassible and has its own health.

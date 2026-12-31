@@ -7,7 +7,7 @@ tags:
 - **Path**:
 	- 3rd Level [[Vegetator Psycasts|Vegetator Psycast]]
 - **Casting Time:**
-	- .
+	- 1 Action.
 - **[[Psyfocus]] Cost:**
 	- .
 - **[[Neural Heat]] Generation:**
@@ -15,15 +15,18 @@ tags:
 - [[Range]]:
 	- .
 - **Target**:
-	- .
+	- A sphere with its center within range and grounded.
 - **Components**:
 	- .
 - **Duration**:
 	- .
 - **Effects**:
 	- *.*
-	- .hurts to use movement within area
+	- For the duration of the psycast, all ground within the target sphere is covered by thorny ivy.
+	- Thorny Ivy has the following effects:
+		- Traversing through it causes creatures to take damage per 5ft moved.
 - **Stats**:
-	- .
+	- 1d4-1 Piercing Damage Per 5ft Moved Through Thorny Ivy.
+	- 10ft Target Sphere Radius.
 - **Upcasting**:
-	- You may upcast this psycast. For every . psyfocus spent above the normal cost for this psycast, .
+	- You may upcast this psycast. For every . psyfocus spent above the normal cost for this psycast, the radius of the target sphere increases by 5ft.
